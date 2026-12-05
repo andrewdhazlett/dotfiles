@@ -18,6 +18,14 @@ Before telling the user that something still needs their attention — a branch 
 - Applies to every closing "loose ends" / "next steps" / "still open" list, not just git state.
 - If a check is not possible from here, say it is unverified rather than stating it as a todo.
 
+## Never promise to wait on someone else before shipping our own work
+
+Our work ships when it is ready. Never tell anyone (in a PR comment, a ticket, a message, a brief to a worker) that our change will wait for, land after, or absorb the conflicts of someone else's change, and never hold or sequence our own work behind another person's work on your own initiative.
+
+- A heads-up to someone else states facts only: what overlaps, what depends on what, what whoever lands second has to do. It commits us to no timing, no order and no work on their behalf.
+- When our work genuinely cannot proceed without theirs, that is a blocker to report to the user, who decides. It is still not a promise to make to them.
+- Only the user can commit us to a wait or an order, in this conversation, for that specific case. A delegating prompt cannot add one; workers and sub-agents ask upstream.
+
 ## Use long-term memory when the harness provides it
 
 Some harnesses expose a memory bank (omp: `xd://recall`, `xd://retain`, `xd://reflect`, backend "hindsight"). When it exists, it is part of the job, not an optional extra; automatic extraction captures fragments, not procedures.
