@@ -1,5 +1,5 @@
 modelRoles:
-  default: anthropic/claude-opus-5-5:high
+  default: anthropic/claude-fable-5-2:high
   plan: anthropic/claude-opus-5-5:max
   slow: openai-codex/gpt-6.2-sol:max
   task: openai-codex/gpt-6.2-sol:xhigh
