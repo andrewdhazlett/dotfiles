@@ -28,7 +28,7 @@ Our work ships when it is ready. Never tell anyone (in a PR comment, a ticket, a
 
 ## Use long-term memory when the harness provides it
 
-Some harnesses expose a memory bank (omp: `xd://recall`, `xd://retain`, `xd://reflect`, backend "hindsight"). When it exists, it is part of the job, not an optional extra; automatic extraction captures fragments, not procedures.
+Some harnesses expose a memory bank (omp: the `recall`, `retain` and `reflect` tools, backend "hindsight"). When it exists, it is part of the job, not an optional extra; automatic extraction captures fragments, not procedures.
 
 - **Recall first** for any question about past work, prior decisions, or "how did we do X" — before searching transcripts or the archive. A recall hit usually names the session to open.
 - **Recalled facts are leads, not ground truth.** A memory records a moment; verify anything about current state (open work, pending choices, config, branch/PR/ticket status) live before acting on or reporting it.
