@@ -20,6 +20,13 @@ task:
     sonic: "@smol"
   agentServiceTierOverrides:
     sonic: priority
+  agentAdvisor:
+    task: "on"
+    reviewer: "on"
+  agentPrewalk:
+    task: "on"
+  agentSoftRequestBudget:
+    task: 400
 compaction:
   thresholdTokens: 280000
 memory:
