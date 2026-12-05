@@ -1,19 +1,19 @@
 modelRoles:
   default: anthropic/claude-opus-5-5:high
   plan: anthropic/claude-opus-5-5:max
-  slow: openai-codex/gpt-6-astra:max
-  task: openai-codex/gpt-6-astra:xhigh
-  smol: openai-codex/gpt-6-astra:low
+  slow: openai-codex/gpt-6.1-sol:max
+  task: openai-codex/gpt-6.1-sol:xhigh
+  smol: openai-codex/gpt-6.1-sol:low
   vision: anthropic/claude-opus-5-5:high
   commit: anthropic/claude-sonnet-5-5:medium
-  advisor: openai-codex/gpt-6-astra:high
+  advisor: openai-codex/gpt-6.1-sol:high
   tiny: "@smol"
   memory: "@smol"
   widget: "@smol"
   judge: anthropic/claude-sonnet-5-5
 task:
   agentModelOverrides:
-    scout: anthropic/claude-sonnet-5-5:low
+    scout: openai-codex/gpt-6.1-sol:medium
     reviewer: "@advisor"
     security-reviewer: "@slow"
     task: "@task"
