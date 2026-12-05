@@ -2,7 +2,7 @@ modelRoles:
   plan: anthropic/claude-fable-5-2:max
   slow: openai/gpt-6.2-sol:max
   task: openai/gpt-6.2-sol:max
-  smol: anthropic/claude-haiku-4-5
+  smol: openai/gpt-6.2-sol:low
   vision: anthropic/claude-opus-5-5:high
   commit: anthropic/claude-sonnet-5-5
   advisor: openai/gpt-6.2-sol:high
@@ -13,7 +13,7 @@ modelRoles:
   default: anthropic/claude-fable-5-2:high
 task:
   agentModelOverrides:
-    scout: anthropic/claude-sonnet-5-5:low
+    scout: openai/gpt-6.2-sol:high
     reviewer: "@advisor"
     security-reviewer: "@slow"
     task: "@task"
