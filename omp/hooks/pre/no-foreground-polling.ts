@@ -13,9 +13,10 @@ const REASON =
   'Start the wait as a background job (`bash` with `async: true`) or hand it to a background subagent, then end the turn; ' +
   'the result is delivered automatically.';
 
-// `sleep 5`, `gh run watch`, `gh pr checks --watch`, `watch -n`, `tail -f`.
+// `sleep 5`, `gh run watch`, `gh pr checks --watch`, `watch -n`, `tail -f`. `watch` counts only as the
+// command itself: `workers.py watch --status` is a point-in-time check, not a wait.
 const SHELL_POLL =
-  /(?:^|[\s;&|(])sleep\s+[\d.$]|\bgh\s+run\s+watch\b|\s--watch\b|(?:^|[\s;&|(])watch\s+-|\btail\s+(?:-\w*\s+)*-\w*[fF]\b/;
+  /(?:^|[\s;&|(])sleep\s+[\d.$]|\bgh\s+run\s+watch\b|\s--watch\b|(?:^|[;&|(])\s*watch\s+-|\btail\s+(?:-\w*\s+)*-\w*[fF]\b/;
 
 // The deputy's blocking primitive; never a top-level session's, async or not.
 const WORKERS_WAIT = /\bworkers\.py\b[^;&|\n]*\swait\b/;
